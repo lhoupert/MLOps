@@ -2,7 +2,7 @@ apache-airflow==2.1.0
 airflow-provider-great-expectations==0.0.6
 dvc==2.1.0
 fastapi==0.63.0
-feast==0.10.5
+feast==0.67.0
 matplotlib==3.2.2
 mlflow==1.13.1
 nltk==3.2.5
